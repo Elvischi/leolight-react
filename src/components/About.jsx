@@ -4,7 +4,7 @@ import Profile from './image/profile.jpeg'
 
 export default function About() {
   return (
-    <div className='bg-white text-black'>
+    <div className="bg-white text-black">
       <section
         id="about"
         className="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-5 gap-16"
@@ -15,9 +15,13 @@ export default function About() {
             Engineering that follows the sun.
           </h2>
           <p className="mt-6 text-muted">
-            I am a Solar Engineer with 6+ years of experience designing and
-            installing PV systems for residential, commercial, institutional,
-            and public projects.
+            <strong className='text-black'>Nwakonuche Stanley Chibuzor</strong>
+            <br />
+            Solar Engineer | PV System Design & Installation <br />
+            📍 Awka, Anambra State, Nigeria
+            <br /> <br /> I am a Solar Engineer with 6+ years of experience
+            designing and installing PV systems for residential, commercial,
+            institutional, and public projects.
           </p>
           <p className="mt-4 text-muted">
             My work combines technical precision with practical thinking,
@@ -28,7 +32,10 @@ export default function About() {
           <h3 className="font-semibold mt-10 mb-4">Core Competencies</h3>
           <ul className="grid sm:grid-cols-2 gap-3">
             {SKILLS.map((s) => (
-              <li key={s} className="flex items-center gap-3 text-sm text-black">
+              <li
+                key={s}
+                className="flex items-center gap-3 text-sm text-black"
+              >
                 <span className="w-1.5 h-1.5 rounded-full bg-accent" />
                 {s}
               </li>
@@ -48,7 +55,11 @@ export default function About() {
         <div className="md:col-span-2">
           {/* Replace with your portrait */}
           <div className="aspect-[4/5] rounded-2xl panels relative overflow-hidden border border-line">
-            <img src={Profile} alt="Profile" className="w-full h-full object-cover" />
+            <img
+              src={Profile}
+              alt="Profile"
+              className="w-full h-full object-cover"
+            />
             <div className="absolute bottom-4 left-4 text-xs tracking-widest uppercase text-muted">
               Lead engineer · Leolight
             </div>

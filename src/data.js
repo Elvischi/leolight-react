@@ -22,12 +22,12 @@ export const STATS = [
 ]
 
 export const PROJECTS = [
-  { title: 'Rooftop PV Estate', category: 'Residential', size: '12 kWp', image: Pan5, location: 'Lagos', year: '2025'},
-  { title: 'Commercial Rooftop Array', category: 'Commercial', size: '250 kWp', image: Pan2, location: 'Abuja', year: '2024' },
-  { title: 'Clinic Off-Grid Microgrid', category: 'Institutional', size: '40 kWp + storage', image: Pan3, location: 'Kano', year: '2023' },
-  { title: 'Solar Street Lighting', category: 'Public', size: '120 poles', image: Pan4, location: 'Enugu', year: '2022' },
-  { title: 'Hybrid Inverter & Battery', category: 'Residential', size: '10 kWh', image: Inverter, location: 'Port Harcourt', year: '2021' },
-  { title: 'Solar Water Pumping', category: 'Agricultural', size: '5 HP', image: Pan6, location: 'Ibadan', year: '2020' },
+  {  category: 'Residential',  image: Pan5, location: 'Lagos', year: '2025'},
+  {  category: 'Commercial',  image: Pan2, location: 'Abuja', year: '2024' },
+  {  category: 'Institutional',  image: Pan3, location: 'Kano', year: '2023' },
+  {  category: 'Public',  image: Pan4, location: 'Enugu', year: '2022' },
+  {  category: 'Residential',  image: Inverter, location: 'Port Harcourt', year: '2021' },
+  {  category: 'Agricultural',  image: Pan6, location: 'Ibadan', year: '2020' },
 ]
 
 export const SKILLS = [
