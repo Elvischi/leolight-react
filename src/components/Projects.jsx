@@ -17,13 +17,13 @@ export default function Projects() {
             <div className="h-96 panels relative">
               <img src={p.image} alt={p.title} className="w-full h-full object-cover" />
             </div>
-            <div className="p-5">
+            {/* <div className="p-5">
               <p className="text-xs uppercase tracking-widest text-accent">
                 {p.category}
               </p>
               <h3 className="font-semibold text-lg mt-1">{p.title}</h3>
               <p className="text-sm mt-1 text-muted">{p.size}</p>
-            </div>
+            </div> */}
           </article>
         ))}
       </div>
